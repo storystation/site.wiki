@@ -43,6 +43,7 @@ Site > Serveur > BDD
       "id" : "id",
       "email" : "email",
       "mdp" : "mdp",
+      "token" : "token",
       "pseudo" : "pseudo"
    }
 }
@@ -86,3 +87,6 @@ Réponse :
 ```
 
 ## NOUVELLE HISTOIRE
+
+distance
+mélange des couleurs
