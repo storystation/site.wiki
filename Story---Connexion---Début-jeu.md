@@ -102,7 +102,7 @@ Site > Serveur > BDD
 Site > Serveur > Embed  
 Embed > Serveur > Site  
 
-A DEFINIR :
+A DEFINIR 
 
 ```
 {
@@ -116,6 +116,8 @@ A DEFINIR :
    }
 }
 ```
+
+A DEFINIR : Voir > [Serveur > Spec story](https://github.com/storystation/server/wiki/Spec-story)
 
 ## MODULES ?
 - distance ?
