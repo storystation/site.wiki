@@ -92,12 +92,13 @@ Site > Serveur > BDD
 | Module1 oui/non (SWITCH)    |
 | Module2 oui/non (SWITCH)    |
 | (Non dispo pour daltoniens) |
+| ...                         |
 |                             |
 |            JOUER            |
 
-Site > Serveur > BDD
-Site > Serveur > Embed
-Embed > Serveur > Site
+Site > Serveur > BDD  
+Site > Serveur > Embed  
+Embed > Serveur > Site  
 
 A DEFINIR :
 
@@ -114,5 +115,6 @@ A DEFINIR :
 }
 ```
 
-distance
-mélange des couleurs
+## MODULES ?
+- distance ?
+- mélange des couleurs ?
