@@ -41,8 +41,8 @@ Site > Serveur > BDD
 {
    "user" : {
       "id" : "id",
-      "email" : "email",
-      "mdp" : "mdp",
+      "mail" : "email",
+      "password" : "mdp",
       "token" : "token",
       "pseudo" : "pseudo"
    }
@@ -58,35 +58,61 @@ Réponse :
 
 ## DASHBOARD
 
-| LOGO               |
-| ----------         |
-| Bonjour X          |
-| Refaire histoire ? |
-| - Histoire 1       |
-| - Histoire 2       |
-| - Histoire 3       |
-| NOUVELLE HISTOIRE  |
+| LOGO                    |
+| ----------              |
+| Bonjour PSEUDO          |
+|                         |
+| Statistiques :          |
+| Parties jouées : 2      |
+| Taux de réussite : 70 % |
+|                         |
+|    NOUVELLE HISTOIRE    |
+
+Site > Serveur > BDD
 
 ```
 {
    "user" : {
       "id" : "id",
-      "pseudo" : "pseudo"
-   },
-   "story" : {
-      "id" : "id",
-      "user_id" : "pseudo",
-      "status" : "status",
-   },
-   {
-      "id" : "id",
-      "user_id" : "pseudo",
-      "status" : "status",
-   }, ...
+      "pseudo" : "pseudo",
+      "games" : "4",
+      "success_rate" : "INT"
+   }
 }
 ```
 
 ## NOUVELLE HISTOIRE
+
+| LOGO                        |
+| ----------                  |
+| Nom perso : INPUT           |
+|                             |
+| Activation des modules :    |
+|                             |
+| Module1 oui/non (SWITCH)    |
+| Module2 oui/non (SWITCH)    |
+| (Non dispo pour daltoniens) |
+|                             |
+|            JOUER            |
+
+Site > Serveur > BDD
+Site > Serveur > Embed
+Embed > Serveur > Site
+
+A DEFINIR :
+
+```
+{
+   "story" : {
+      "id" : "id",
+      "user_id" : "id",
+      "character_name" : "nom",
+      "module_1" : BOOL,
+      "module_2" : BOOL,
+      ...
+   }
+}
+```
 
 distance
 mélange des couleurs
