@@ -60,15 +60,16 @@ Réponse :
 
 ## DASHBOARD
 
-| LOGO                    |
-| ----------              |
-| Bonjour PSEUDO          |
-|                         |
-| Statistiques :          |
-| Parties jouées : 2      |
-| Taux de réussite : 70 % |
-|                         |
-|    NOUVELLE HISTOIRE    |
+| LOGO                     |
+| ----------               |
+| Bonjour PSEUDO           |
+|                          |
+| Statistiques :           |
+| Parties jouées : 2       |
+| Taux de réussite : 70 %  |
+| Temps passé : 2 h 34 min |
+|                          |
+|    NOUVELLE HISTOIRE     |
 
 Site > Serveur > BDD
 
