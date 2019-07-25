@@ -18,7 +18,8 @@ Site > Serveur > BDD
 Réponse :
 ```
 {
-   "connexion" : "OK"
+   "connexion" : "OK",
+   "token" : token
 }
 ```
 
@@ -52,7 +53,8 @@ Site > Serveur > BDD
 Réponse :
 ```
 {
-   "connexion" : "OK"
+   "connexion" : "OK",
+   "token" : token
 }
 ```
 
