@@ -13,6 +13,7 @@ ws.onopen = (event) => {
 ### Lecture d'un message du serveur
 ```
 ws.onmessage = (event) => {
+  // The data returned can be accessed by event.data
   console.log(event); // The message returned by the server, use JSON.parse() to parse it to a valid JSON format if necessary.
 };
 ```
