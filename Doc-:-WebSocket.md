@@ -15,7 +15,7 @@ Lorsque la connexion est ouverte avec le serveur, il est possible d'envoyer des 
 _Note : Si les données à envoyer sont des données JSON, penser à utiliser `JSON.strigify()` pour envoyer des données valides._
 ```
 ws.onopen = (event) => {
-  ws.send('Message a envoyer'); // Message to sent.
+  ws.send('Message to send');
 };
 ```
 ### Lecture d'un message du serveur
