@@ -1,5 +1,5 @@
-# Utilisation des WebSocket
-> Méthode native, aucun paquet utilisé. [Voir la doc MDN](https://mzl.la/2Niocye).
+# Utilisation des WebSockets
+> API WebSocket, aucun paquet à installer via NPM ou autre. [Voir la doc MDN](https://mzl.la/2Niocye).
 
 ### Création d'un objet `WebSocket`
 `ws = new WebSocket('wss://www.example.com/socketserver'); // Careful, remember to use (ws:// || wss://) and not (http:// || https://)`
