@@ -7,12 +7,12 @@
 ### Envoi d'un message vers le serveur
 ```
 ws.onopen = (event) => {
-  ws.send('Message a envoyer'); // Message to sent, use JSON.stringify() to send valid JSON data.
+  ws.send('Message a envoyer'); // Message to sent, use JSON.stringify() to send valid JSON data if necessary.
 };
 ```
 ### Lecture d'un message du serveur
 ```
 ws.onmessage = (event) => {
-  console.log(event); // The message returned by the server.
+  console.log(event); // The message returned by the server, use JSON.parse() to parse it to a valid JSON format if necessary.
 };
 ```
