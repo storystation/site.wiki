@@ -24,8 +24,8 @@ Lorsque le serveur envoi un message vers l'application, un évènement `message`
 _Note : Si les données retournées sont et doivent être au format JSON, il est nécessaire de devoir les décrire, penser à utiliser `JSON.parse()` pour transformer la chaîne de caractère envoyée par le serveur en données JSON valides._
 ```
 ws.onmessage = (event) => {
-  // The data returned can be accessed by event.data
-  console.log(event); // The message returned by the server.
+  console.log(event); // Log everything returned by the server.
+  // The data returned by the server can be accessed by `event.data`
 };
 ```
 ### Fermeture de la connexion avec le serveur
